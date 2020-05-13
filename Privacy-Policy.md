@@ -1,9 +1,7 @@
-This privacy policy covers use of the addon.
-
-## Add-on
 The addon/extension Extract Data doesn't collect any personal information.
 
 The terms 'We' and 'Us' used below refer to developers of this addon
+
 The terms 'You' used below refer to users of this addon
 
 ### User Interactions & Technical Data
@@ -18,7 +16,7 @@ The terms 'You' used below refer to users of this addon
 
 
 ## Notice: Usage of Browser and Addon Stores:
-- Please also refer to privacy policy of your browser or addons store. As this addon is published in addons store, those collect usage and information.
+- Please also refer to privacy policy of your browser or addons store. As this addon is published in addons store, those may collect usage and personal information.
 
 ## Notice: External communication
 - It is still possible to communicate with us through external channels, which is not covered by this privacy policy. 
